@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <script>
+
+        /*
+
+        function greeting(){
+            console.log('Hello')
+        }
+
+        greeting();
+
+        const n=10;
+
+        // Anonymous Function - Function without a name (no hoisting)
+        const function1=function (){
+            console.log('Hello2')
+        }
+        console.log(function1);
+        console.log(typeof function1);
+        function1()
+
+
+        // function inside an object is method
+        const object1={
+            num:2,
+            fun:function (){
+                console.log('hello3')
+            }
+        }
+
+        object1.fun();
+
+
+        function display(param){
+            console.log(param)
+        }
+
+        display(2);
+
+
+        // Passing a function into another function
+        function run(param){
+            param()
+        }
+
+        run(function (){  // callback
+            console.log('hello4')
+        })
+
+        */
+
+
+        /*
+        // Run the code in future 3000 -> 3sec
+         setTimeout(function(){
+            console.log('TImeout');
+            console.log('TImeout2');
+         },3000);
+
+
+         console.log('Next line')
+
+
+         // SetInterval will run the function every 3second
+         setInterval(function(){
+            console.log('Interval')
+         },3000)
+
+         console.log('Next Line 2')
+
+         */
+
+         [
+            'Make dinner',
+            'Wash dishes',
+            'watch youtube'
+         ].forEach(function(value,index) {
+            if(value==='Wash dishes'){
+                return
+            }
+            console.log(value)
+            console.log(index)
+
+         })
+
+        
+
+
+    </script>
+</body>
+</html>

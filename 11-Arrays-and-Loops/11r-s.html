@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function removeEgg(arr){
+            let result=[]
+            let total=0;
+            for(let i=0;i<arr.length;i++){
+                if(arr[i]==='egg' && total<2){
+                    total++;
+                    continue
+                }else{
+                result.push(arr[i]);
+                }
+            }
+            return result
+        }
+        console.log(removeEgg(['egg','apple','egg','egg','ham']))
+    </script>
+</body>
+</html>

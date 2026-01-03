@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // Short circuts
+
+    // if the value one side is falsy it will stop the execution &&
+    // if the value one side is truthy it will stop the execution ||
+
+    let v;
+
+    const b=0; // This const can be empty should be initialised with a value
+    // Ternary opertor
+    const result=0? 'truthy' : 'falsy';
+    console.log(result);
+
+    // Guard Operator
+
+    fasle && console.log('This wont run');
+
+    const message= 5 && 'hello';
+    console.log(message);
+
+    // Default operator
+
+
+   const currency='EUR'||'USD'
+   console.log(currency);    // EUR
+
+   const currency1=undefined||'USD'
+   console.log(currency);   // USD
+
+  </script>
+  
+</body>
+</html>

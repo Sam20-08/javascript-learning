@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Length</title>
+</head>
+<body>
+  <script>
+    function convertLength(Length,from,to){
+      if(from==='miles' && to==='km'){
+        return Length*1.7;
+      }
+      else if(from==='km' && to==='miles'){
+        return Length*0.6;
+      }
+      else{
+        console.log(Length)
+      }
+    }
+    console.log(convertLength(50,'miles','km'));
+    console.log(convertLength(32,'km','miles'));
+    console.log(convertLength(32,'km','km'));
+  </script>
+</body>
+</html>

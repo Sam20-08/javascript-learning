@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Unique(arr){
+            let res=[]
+            for(let i=0;i<arr.length;i++){
+                const value=arr[i]; //green
+
+                let j=0
+                while(j<res.length){
+                    if(res[j]===value)
+                    j++
+                    continue
+                }
+                res.push(value)
+                break
+            }
+            return res;
+            
+        }
+       console.log(Unique(['green','red','blue','red']))
+   </script>
+</body>
+</html>

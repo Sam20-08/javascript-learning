@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App</title>
+</head>
+<body>
+    <button  class="js-add-button">Add</button>
+    <button  class="js-remove-button">Remove</button>
+    <script>
+        let count=2;
+
+        document.querySelector('.js-add-button')
+            .addEventListener('click',()=>{
+                count++;
+            })
+
+            document.querySelector('.js-remove-button')
+                .addEventListener('click',()=>{
+                    count--;
+                })
+
+            setInterval(()=>{
+            if(document.title==='App' && count>0){
+                document.title=`(${count}) New Messages`
+            }
+        else{
+            document.title='App'
+        }},1000)
+        
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objects</title>
+</head>
+<body>
+  <script>
+
+    /*
+    const product={
+      name : 'socks',
+      price : 50
+    }
+    console.log(product)
+    console.log(typeof product)
+    console.log(product.name)
+    console.log(product.price)
+
+    product.name='Cotton socks'
+    
+    console.log(product);
+
+    product.tax=0.01
+
+    console.log(product)
+
+    delete product.tax;
+    console.log(product);
+
+    */
+
+
+    /*
+    // JSON 
+
+    const prod2={
+      name:'shrit',
+      'delivery-time':'1 day',
+      rating:{
+        star:4,
+        count:89
+      },
+      fun : function function1(){
+        console.log('Function inside object');
+      }
+    };
+    console.log(prod2['name'])
+    // console.log(prod2.delivery-time) - don't work
+    console.log(prod2['delivery-time'])
+    console.log(prod2.rating)
+    console.log(prod2.rating.star)
+
+    prod2.fun();
+
+    console.log(typeof console.log)
+    console.log(typeof console)
+
+    console.log(JSON.stringify(prod2));
+    console.log(typeof JSON.stringify(prod2));
+
+    const jsonstring=JSON.stringify(prod2)
+    console.log(JSON.parse(jsonstring))
+    
+    */
+
+    // Auto Boxing will not work with null and undefined
+    console.log('Hello'.length)
+    console.log('Hello'.toUpperCase())
+    console.log('Hello'.toLowerCase())
+    // console.log(102.toString())
+    console.log(true.toString())
+
+    // References
+
+    const object1={
+      message:'Hello'
+    }
+    const object2=object1;
+
+    object1.message='Good job';
+    console.log(object1)
+    console.log(object2)
+
+    const object3={
+      message:'Good job'
+    }
+
+    console.log(object1===object3)  // comapring the references not the values
+    console.log(object1===object2)
+
+
+    const object4={
+      message:'Good job',
+      price:799
+    }
+
+    // Destructing
+    // const message=object4.message;
+    const {message}=object4
+    const {price}=object4
+    console.log(message)
+    console.log(price)
+
+
+    //ShortHand Property 
+
+
+    const object5={
+      // message: message
+      message,
+
+       // ShortHand Method
+
+      /*
+      method:function f1(){
+        console.log('Method')
+      }
+        */
+
+        message(){
+          console.log('Method')
+        }
+
+    }
+    console.log(object5)
+    object5.method()
+
+
+  </script>
+</body>
+</html>

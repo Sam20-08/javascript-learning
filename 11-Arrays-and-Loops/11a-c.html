@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const number=[10,20,30]
+        console.log(number)
+        number[2]=99
+        console.log(number)
+
+        function getLastValue(arr){
+             <!-- for(let i=0;i<arr.length;i++)  -->
+                console.log(arr[arr.length-1])
+        }
+
+        getLastValue([10,20,30])
+        getLastValue([10,20,30,50])
+        getLastValue(['hi','Hello','good'])
+
+
+        function arraySwap(array){
+            const first=array[0];
+            array[0]=array[array.length-1]
+            array[array.length-1]=first
+            console.log(array)
+        }
+        arraySwap([1,20,22,24,5])
+        arraySwap(['hi','hello','good'])
+    </script>
+</body>
+</html>

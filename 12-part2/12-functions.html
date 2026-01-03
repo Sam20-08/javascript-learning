@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="" class="js-button">Click</button>
+    <script>
+
+        /*
+
+        const regularFunction =function(param1,param2){
+            console.log('Hello from Regular');
+            return 5;
+        }
+
+        const arrowFUnction=(param1,param2)=>{
+            console.log('Hello');
+            return 5;
+        }
+
+        arrowFUnction()
+
+        // when there is only single parameter the brackets are optional
+
+        const oneParam=param=>{
+            console.log(param+1)
+        };
+
+        oneParam(2)
+
+        // when ther e is only one return we can remove the curly brackets and return statements
+       // const oneLine=()=>{return 2+3; }
+       // when ever there is arrow it will return whatever in the right
+        const oneLine=()=> 2+3;
+        console.log(oneLine());
+
+        [
+            'Make dinner',
+            'Wash dishes',
+            'watch youtube'
+         ].forEach((value,index)=> {
+            if(value==='Wash dishes'){
+                return;
+            }
+            console.log(value)
+            console.log(index)
+         })
+
+         // arrow function inside an object
+
+         const obj1={
+            method : ()=>{
+
+            },
+            method(){
+
+            }
+         }
+
+         */
+
+         /*
+        const buttonElement=document.querySelector('.js-button')
+
+        const eventListener=()=>{
+            console.log('Click')
+        };
+
+        // for removing we need to pass the function so we save in it in variable
+        buttonElement.addEventListener('click',eventListener)
+
+        buttonElement.removeEventListener('click',eventListener)
+
+         buttonElement.addEventListener('click',()=>{
+            console.log('Click2')
+        })
+            */
+
+        // Filter() and Map()
+
+        console.log(
+            [1,-2,3].filter((value,index)=>{
+
+                /*
+                    if(value>=0){
+                        return true
+                    }
+                    else{
+                        return false
+                       }
+                */
+                //return true we can return truthy or falsy value instead of true or false
+                //return false
+                return value>=0;
+            })
+        )
+
+       console.log([1,2,3].map((value,index)=>{
+            return value*2;
+        }))
+
+        console.log([1,2,3].map(value=>value*2))
+
+        // Closure
+
+        // If a function has access to a value 
+        // It will always access to that value
+
+    </script>
+</body>
+</html>

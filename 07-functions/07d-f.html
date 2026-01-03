@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature</title>
+</head>
+<body>
+  <script>
+    function fahrenheit(celsius){
+      return (celsius*9/5)+32
+    }
+
+    console.log(fahrenheit(10));
+
+
+    function converttoCelsius(fahrenheit){
+      return (fahrenheit-32)*5/9;
+    }
+
+    console.log(converttoCelsius(50));
+
+    function convertTemperature(degree,unit){
+      if(unit==='f'){
+        return fahrenheit(degree);
+      }
+      else{
+        return converttoCelsius(degree);
+      }
+    }
+
+   console.log(convertTemperature(100,'f'));
+    console.log(convertTemperature(50,'c'));
+  </script>
+</body>
+</html>

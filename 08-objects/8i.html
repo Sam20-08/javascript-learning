@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head></head>
+  <body>
+    <button onclick="guess('heads')">head</button>
+    <button onclick="guess('tails')">Tail</button>
+    <script>
+
+      let score=JSON.parse(localStorage.getItem('res')) || {
+        wins:0,
+        losses:0,
+      }
+
+      // let score={
+      //     wins:0,
+      //     losses:0
+      //   }
+       
+      
+      function guess(guess){
+        const randomNumber = Math.random();
+        const result = randomNumber < 0.5 ? 'heads' : 'tails';
+        let res=guess=== result ? 'You win!' : 'You lose!';
+        
+        if(res==='You win!'){
+          score.wins+=1;
+        }
+        else{
+          score.losses+=1;
+        }
+         localStorage.setItem('res',JSON.stringify(score));
+        alert(`Your Result : Wins: ${score.wins} and Losses: ${score.losses}`)
+      }
+    </script>
+  </body>
+</html>

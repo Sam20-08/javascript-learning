@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input placeholder="Name" class="inputValue" onkeydown="Namekeydown(event)">
+  <button onclick="outputText()">Submit</button>
+  <p class="js-out"></p>
+  <script>
+
+    function Namekeydown(event){
+      if(event.key==='Enter'){
+        outputText()
+      }
+    }
+
+
+    function outputText(){
+      const Name=document.querySelector('.inputValue').value;
+      document.querySelector('.js-out').innerHTML=`Your Name is: ${Name}`
+    }
+  </script>
+</body>
+</html>

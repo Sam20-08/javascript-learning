@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="js-button js-button-click"
+     >Add to Cart</button>
+    <p class="js-para"></p>
+    <script>
+       
+        //let isadded=false;
+        let intervalId;
+
+        document.querySelector('.js-button-click')
+            .addEventListener('click',()=>{
+                clickButton();
+            })
+
+        function clickButton(){
+           const messageElement= document.querySelector('.js-para')
+           messageElement.innerHTML='Added'
+
+           clearTimeout(intervalId)
+
+        intervalId=setTimeout(()=>{
+            messageElement.innerHTML=''
+        },2000)
+    }
+            
+    </script>
+</body>
+</html>
